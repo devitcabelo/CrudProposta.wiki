@@ -1,8 +1,8 @@
 # Bem vindo ao CrudProposta wiki!
 
 ## Requerimentos:
-Possuir ruby 2.2.6p396 instalado/n
-Possuir rails 5.0.0.1 instalado/n
+Possuir ruby 2.2.6p396 instalado\n
+Possuir rails 5.0.0.1 instalado\n
 
 ## Procedimento:
 Abra seu terminal./n
