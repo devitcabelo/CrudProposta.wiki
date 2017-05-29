@@ -1,11 +1,11 @@
 # Bem vindo ao CrudProposta wiki!
 
 ## Requerimentos:
-Possuir ruby 2.2.6p396 instalado
-Possuir rails 5.0.0.1 instalado
+Possuir ruby 2.2.6p396 instalado/n
+Possuir rails 5.0.0.1 instalado/n
 
 ## Procedimento:
-Abra seu terminal.
+Abra seu terminal./n
 Caminhe até a pasta de seus projetos(ou de sua preferência).
 Rode em seu terminal o comando 
     git clone git@github.com:DevItCabelo/CrudProposta.git
